@@ -126,6 +126,14 @@ flowchart LR
   Design --> Outer
 ```
 
+## 難搞嘅位
+
+三個真係要花時間 debug 嘅位，同埋佢哋點樣改變咗設計。
+
+- **外螢幕冇畫圖 API。** 唯一嘅路係 `cameraCapture` scene accessory，佢只會喺 `AVCaptureSession` 運行期間先存在，而且系統隨時可以收返。所以相機 session 成場比賽都保持住，accessory 個 scene 只係引擎嘅唯讀投影，遊戲狀態完全唔靠佢。
+- **一個過時嘅 `stop()` 令外螢幕黑咗。** Session 嘅開始同停止以前係用冇次序保證嘅 detached task 發出，所以舊嘅停止可以喺新嘅開始之後先到。而家所有 session 操作都按呼叫次序排入同一條 serial queue，仲有 generation token 去丟棄被超越咗嘅開始結果。
+- **淨係喺真機先 crash 嘅 Swift 6 closure。** 喺 `@MainActor` 型別入面寫嘅 closure，如果由 AVFoundation 或 Photos 喺自己條 queue 呼叫，會被推斷為 main actor 隔離，行嗰陣就 crash。呢類 closure 一律喺 `nonisolated` 函數入面建立，而相機路徑就靠啟動旗標嘅模擬輸入同真機檢查清單嚟驗證。
+
 ## 原始碼
 
 原始碼上架前保持私有。歡迎透過我嘅 [GitHub 主頁](https://github.com/ryopang) 聯絡，我好樂意介紹架構、程式碼同測試。

@@ -157,6 +157,14 @@ flowchart LR
   Design --> Outer
 ```
 
+## Hard problems
+
+Three things that took real debugging, and what they changed in the design.
+
+- **The outer display has no drawing API.** The only route is the `cameraCapture` scene accessory, which exists only while an `AVCaptureSession` is running and which the system can revoke at any moment. So the capture session spans the whole match, the accessory scene is a read-only projection of the engine, and no game state ever depends on it.
+- **A stale `stop()` darkened the outer display.** Session start and stop were dispatched as unordered detached tasks, so an old stop could land after a fresh start. Every session operation now goes through one serial queue in call order, with a generation token that drops results from an overtaken start.
+- **A Swift 6 closure that trapped only on hardware.** A closure written inside a `@MainActor` type but called by AVFoundation or Photos on its own queue is inferred main-actor isolated and crashes at runtime. Those closures are built in `nonisolated` functions, and the capture paths are covered by launch-flag fakes plus a real-device checklist.
+
 ## Source code
 
 The source is private until launch. I'm happy to walk through the architecture, code and tests on request — reach me through my [GitHub profile](https://github.com/ryopang).
