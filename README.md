@@ -8,12 +8,10 @@
 
 A party charades game for iPhone — built around the way iPhone Duo folds into a tabletop.
 
-**[Download CharaDUO on the App Store](https://apps.apple.com/us/app/charaduo/id6817620557)** — live since October 24, 2026.
-
 [![Platform](https://img.shields.io/badge/iOS-27.1%2B-7c3aed?logo=apple&logoColor=white)](#requirements)
 [![Swift](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)](#under-the-hood)
 [![Languages](https://img.shields.io/badge/languages-5-22c55e)](#five-languages-one-game)
-[![Status](https://img.shields.io/badge/App%20Store-live-22c55e)](https://apps.apple.com/us/app/charaduo/id6817620557)
+[![Status](https://img.shields.io/badge/App%20Store-live-22c55e)](#status)
 
 **English** · [繁體中文](README.zh-Hant.md) · [简体中文](README.zh-Hans.md) · [粵語](README.zh-HK.md) · [日本語](README.ja.md)
 
@@ -71,8 +69,19 @@ moments, replayable at 1×, 2× or 3× — chipmunk voices included — and sava
 <br /><sub>Also plays beautifully on a regular iPhone — no Duo needed.</sub>
 </div>
 
+## Themes
+
+Unlock **Unlimited** and pick a look in Settings: **Arcade**, **Thanksgiving** or **Christmas**. Each one re-dresses the whole game, including the live round and the outer display, with its own backdrop and typeface (and its own Japanese and Chinese faces). The game and the words never change, and Classic stays the default.
+
+<div align="center">
+<img src="docs/assets/themes-iphone-en.jpg" height="400" alt="Three new themes on iPhone" />
+&nbsp;&nbsp;
+<img src="docs/assets/themes-duo-en.jpg" height="400" alt="Three new themes on iPhone Duo, half folded" />
+</div>
+
 ## Features
 
+- 🎨 **Themes** *(1.2)* — Arcade, Thanksgiving and Christmas looks with their own typefaces, for the inner screen and the outer display alike. Included with Unlimited.
 - 🎭 **12 categories, thousands of words** — movies, TV shows, celebrities,
   superheroes, animals, food, countries, sightseeing, sports, brands, pop songs
   and slang. Pop songs and slang are picked for each language, not translated.
@@ -110,9 +119,7 @@ Custom Game can also play the words in a different language from the interface.
 
 ## Status
 
-CharaDUO is **live on the App Store**: [download it here](https://apps.apple.com/us/app/charaduo/id6817620557). It launched on October 24, 2026.
-
-CharaDUO **1.0.0** was the first release. Update **1.0.2** — menu music, tap sounds, layout polish, refreshed screenshots and in-app promo-code redemption — is live. Update **1.0.5** — a "Get ready, 3, 2, 1, Start!" countdown before every turn on both screens, the answer revealed on the outer screen for half a second on Correct, centred outer-screen content, and the Reaction Reel preview above the word list — was approved on **2026-10-25** and is live. Update **1.0.6** — a more reliable outer display, a "Start!" sound of its own, sound that plays even with the silent switch on, and thousands of words with two new categories, Pop Songs and Slang — is live. Update **1.0.7** — Easy Mode, a way out from the round summary, a larger pause button and a rating prompt after your fourth finished match — was submitted for review on **2026-11-03**. Everything before 1.0.0 was pre-release development (`v0.x`).
+CharaDUO **1.0.0** was the first release. Update **1.0.2** — menu music, tap sounds, layout polish, refreshed screenshots and in-app promo-code redemption — is live. Update **1.0.5** — a "Get ready, 3, 2, 1, Start!" countdown before every turn on both screens, the answer revealed on the outer screen for half a second on Correct, centred outer-screen content, and the Reaction Reel preview above the word list — was approved on **2026-10-25** and is live. Update **1.0.6** — a more reliable outer display, a "Start!" sound of its own, sound that plays even with the silent switch on, and thousands of words with two new categories, Pop Songs and Slang — is live. Update **1.0.7** — Easy Mode, a way out from the round summary, a larger pause button and a rating prompt after your fourth finished match — is live. Update **1.1** — a centred live round on the outer display that follows language changes — is live too. Update **1.2** — three themes (Arcade, Thanksgiving, Christmas), a What's New card and a friendly camera prompt on iPhone Duo — was submitted for review on **2026-11-15** and is set to release on **2026-11-19** once approved. Everything before 1.0.0 was pre-release development (`v0.x`).
 
 ## Under the hood
 
